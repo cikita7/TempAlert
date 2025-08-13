@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <color name="color_panas">#FF8A65</color>
+    <color name="color_dingin">#90CAF9</color>
+    <color name="color_normal">#81C784</color>
+
+    <color name="card_background">#1E1E1E</color>
+    <color name="bg_color">#121212</color>
+    <color name="background_light_grey">#1A1A1A</color>
+
+    <color name="teal_700">#03DAC5</color>
+    <color name="red">#EF5350</color>
+    <color name="indigo_900">#C5CAE9</color>
+    <color name="indigo_600">#9FA8DA</color>
+    <color name="indigo_600_15">#269FA8DA</color>
+    <color name="indigo_600_10">#1A9FA8DA</color>
+    <color name="emerald_600">#80CBC4</color>
+    <color name="gray_200">#3E3E3E</color>
+    <color name="gray_600">#B0BEC5</color>
+    <color name="gray_500">#90A4AE</color>
+    <color name="deep_blue_700">#42A5F5</color>
+    <color name="green_700">#66BB6A</color>
+    <color name="dark_gray">#BDBDBD</color>
+    <color name="orange_500">#FFB74D</color>
+    <color name="blue_500">#64B5F6</color>
+</resources>

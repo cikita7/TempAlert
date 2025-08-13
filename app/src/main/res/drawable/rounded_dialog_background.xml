@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawable ini mendefinisikan background dengan sudut membulat untuk dialog -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Mengatur warna solid untuk background -->
+    <solid android:color="@android:color/white"/>
+
+    <!-- Mengatur radius untuk sudut membulat -->
+    <corners android:radius="16dp"/>
+</shape>

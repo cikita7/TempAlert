@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="color_panas">#FF6347</color>
+    <color name="color_dingin">#4682B4</color>
+    <color name="color_normal">#32CD32</color>
+
+    <color name="card_background">#F5F5F5</color>
+    <color name="bg_color">#F5F7F8</color>
+    <color name="background_light_grey">#F5F5F5</color>
+
+    <color name="grey">#F5F5F5</color>
+
+
+    <color name="teal_700">#018786</color>
+    <color name="red">#FF0000</color>
+    <color name="indigo_900">#1E293B</color>
+    <color name="indigo_600">#4F46E5</color>
+    <color name="indigo_600_15">#264F46E5</color>
+    <color name="indigo_600_10">#1A4F46E5</color>
+    <color name="emerald_600">#059669</color>
+    <color name="gray_200">#E5E7EB</color>
+    <color name="gray_600">#4B5563</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="deep_blue_700">#194374</color>
+    <color name="green_700">#4CAF50</color>
+    <color name="dark_gray">#A9A9A9</color>
+    <color name="orange_500">#FF9800</color>
+    <color name="blue_500">#2196F3</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+
+
+</resources>

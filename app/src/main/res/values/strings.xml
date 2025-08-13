@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">TempAlert</string>
+    <string name="loading_location">Memuat lokasi...</string>
+    <string name="loading_temp">--°C</string>
+    <string name="loading_weather">Memuat cuaca...</string>
+    <string name="loading_humidity">Memuat kelembaban...</string>
+
+    <!-- String baru untuk status suhu -->
+    <string name="loading_status">Memuat status...</string>
+
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+
+    <!-- String untuk UI Cuaca -->
+    <string name="kelembaban_label">Kelembaban:</string>
+    <string name="loading">Memuat data...</string>
+
+    <!-- String untuk pesan error -->
+    <string name="lokasi_permission_denied">Izin lokasi ditolak. Silakan berikan izin di pengaturan.</string>
+    <string name="lokasi_not_found">Gagal mendapatkan lokasi saat ini.</string>
+    <string name="data_weather_error">Gagal mengambil data cuaca.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="app_subtitle">Pantau suhu &amp; cuaca berbasis data BMKG</string>
+    <string name="location_icon_description">Ikon pin lokasi</string>
+    <string name="enable_location_access">Aktifkan Akses Lokasi</string>
+    <string name="location_description">TempAlert membutuhkan akses lokasi untuk menampilkan data cuaca yang akurat di daerah Anda.</string>
+    <string name="allow_location">Izinkan lokasi</string>
+
+    <string name="suhu">Suhu</string>
+    <string name="kondisi">Kondisi</string>
+    <string name="kelembapan">Kelembapan</string>
+    <string name="kondisi_saat_ini">Kondisi Saat Ini</string>
+    <string name="pembaruan_otomatis">Pembaruan otomatis berdasarkan lokasi terpilih.</string>
+    <string name="suhu_status_icon_description">Ikon status suhu</string>
+    <string name="temperature_icon_description">Ikon suhu</string>
+    <string name="weather_icon_description">Ikon cuaca</string>
+    <string name="humidity_icon_description">Ikon kelembapan</string>
+
+    <string name="temperature_format">%s°C</string>
+    <string name="humidity_format">%s%%</string>
+    <string name="dismiss_weather_preview">Tutup pratinjau cuaca</string>
+</resources>
+
